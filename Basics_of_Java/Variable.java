@@ -15,5 +15,9 @@ class Variable{
         boolean f = true;
         System.out.println(f);
 
+        long g = 12l;
+        System.out.println(g);
+        
+
     }
 }
