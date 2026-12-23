@@ -17,7 +17,16 @@ class Variable{
 
         long g = 12l;
         System.out.println(g);
-        
+
+
+
+        int num = 0b101;// this is binary
+        System.out.println(num);
+
+        int num1 = 0x12a;
+        System.out.println(num1);
+
+
 
     }
 }
