@@ -72,9 +72,16 @@ public class Arrrays {
         
 
 
+        //Array ka reference variable is always store in Stack
+        //All the elements or we can say array is store in Heap
 
 
 
+
+        // Primitive -: jab value store hoti hai stack me
+        // non -: jab value store hoti hai Heap me
+
+        //  base + index * size;
 
 
 
